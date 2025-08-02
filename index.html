@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>StrokesByHeart</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+  <div class="container header-flex">
+    <div class="logo-title">
+      <img src="images/logo.png.jpeg" alt="StrokesByHeart Logo" class="logo" />
+      <h1>StrokesByHeart</h1>
+    </div>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<section id="hero" class="pink-section">
+  <div class="container hero-content">
+    <h2 class="heading-black">Art with a Personal Touch 🎨</h2>
+    <p>Custom illustrations, canvas frames, and e-wedding invites made with love.</p>
+    <a href="#contact" class="cta-button">Order Now</a>
+  </div>
+</section>
+
+<section id="about">
+  <div class="container">
+    <h2 class="heading-pink">About Us 🌸</h2>
+    <p>Hi! We're Strokes by Heart — a small dream built with big love!
+From hand-painted frames to digital wedding invites, every creation here is a piece of our heart on paper (or canvas, or screen!).
+We believe in thoughtful gifting, soft aesthetics, and art that speaks — whether it’s a custom portrait, a pyaar-filled wedding invite, or that one frame you didn’t know you needed.
+Made with emotion, sealed with creativity, and sprinkled with ✨just the right amount of pookie energy✨.
+
+Let’s turn your moments into keepsakes — one stroke at a time. 💌🖌️</p>
+  </div>
+</section>
+
+<section id="services" class="pink-section">
+  <div class="container">
+    <h2 class="heading-black">Services</h2>
+    <ul class="services-list">
+      <li>🖌️ Custom Illustrations</li>
+      <li>🖼️ Canvas & Framed Art</li>
+      <li>💌 E-Wedding Invites</li>
+      <li>🎁 Personalized Gifts</li>
+    </ul>
+  </div>
+</section>
+
+<section id="gallery">
+  <div class="container">
+    <h2 class="heading-pink">Gallery</h2>
+  <div class="image-row">
+  <img src="C:\Users\palak\Downloads\Strokesbyheart\images\art1.jpeg" alt="art 1" />
+  <img src="C:\Users\palak\Downloads\Strokesbyheart\images\art2.jpeg" alt="art 2" />
+  <img src="C:\Users\palak\Downloads\Strokesbyheart\images\art3.jpg" alt="art 3" />
+  <img src="C:\Users\palak\Downloads\Strokesbyheart\images\art4.jpg" alt="art 4" />
+</div>
+  </div>
+</section>
+
+<section id="contact" class="pink-section">
+  <div class="container">
+    <h2 class="heading-black">Contact</h2>
+    <p>📧 Email: <a href="mailto:strokesbyheart@gmail.com">strokesbyheart@gmail.com</a></p>
+    <p>📱 Instagram: <a href="https://instagram.com/strokesbyheart" target="_blank">@strokesbyheart</a></p>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <p>&copy; 2025 StrokesByHeart. All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- Floating Chat Button -->
+<div class="chat-button" onclick="openChat()">
+  🎀 Chat
+</div>
+
+<!-- Chat Modal -->
+<div id="chatModal" class="chat-modal">
+  <div class="chat-box">
+    <span class="close-chat" onclick="closeChat()">&times;</span>
+    <h3>Message Us on WhatsApp 💌</h3>
+    <p>Let us know what you loved or what you want to order 🎨</p>
+    <input id="userMessage" type="text" placeholder="Type your message..." />
+    <button class="send-button" onclick="sendToWhatsApp()">Send</button>
+  </div>
+</div>
+<script>
+  function openChat() {
+    document.getElementById("chatModal").style.display = "block";
+  }
+
+  function closeChat() {
+    document.getElementById("chatModal").style.display = "none";
+  }
+
+  function sendToWhatsApp() {
+    const message = document.getElementById("userMessage").value;
+    const phoneNumber = "919130867880"; // Replace with your WhatsApp number
+    const url = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
+    window.open(url, "_blank");
+    closeChat(); // Optional: close the chat box after sending
+  }
+</script>
+
+
+</body>
+</html>
+
+</html>
+
