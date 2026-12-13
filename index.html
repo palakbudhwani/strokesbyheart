@@ -3,122 +3,893 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>StrokesByHeart</title>
+  <title>StrokesByHeart — Bespoke Art, Personalized Coloring Books &amp; Wedding Stationery</title>
+  <meta name="description" content="StrokesByHeart (H.ARTISTY) is a bespoke art studio crafting personalized coloring books, custom digital illustrations, hand-painted canvases, and e-wedding invites." />
+  <link rel="icon" type="image/jpeg" href="logo.png.jpeg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
 </head>
 <body>
 
-<header>
-  <div class="container header-flex">
-    <div class="logo-title">
-      <img src="logo.png.jpeg" alt="StrokesByHeart Logo" class="logo" />
-      <h1>StrokesByHeart</h1>
+  <!-- Studio Announcement Strip -->
+  <div class="announcement-bar">
+    🎀 Bespoke Commissions Open • Personalized Coloring Books, Custom Portraits &amp; E-Wedding Invites
+  </div>
+
+  <!-- Sticky Navigation Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="StrokesByHeart Home">
+        <img src="logo.png.jpeg" alt="StrokesByHeart H.ARTISTY Logo" class="brand-logo" />
+        <div class="brand-text">
+          <span class="brand-name">StrokesByHeart</span>
+          <span class="brand-sub">H.ARTISTY Studio</span>
+        </div>
+      </a>
+
+      <button
+        type="button"
+        class="menu-toggle"
+        id="menuToggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="mainNav"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="main-nav" id="mainNav" aria-label="Primary">
+        <a href="#services">Services</a>
+        <a href="#coloring-books">Coloring Books</a>
+        <a href="#gallery">Portfolio</a>
+        <a href="#process">Process</a>
+        <a href="#about">Studio</a>
+        <a href="#contact" class="nav-cta">Commission Art</a>
+      </nav>
     </div>
-    <nav>
-      <a href="#about">About</a>
-      <a href="#services">Services</a>
-      <a href="#gallery">Gallery</a>
-      <a href="#contact">Contact</a>
-    </nav>
+  </header>
+
+  <main id="top">
+
+    <!-- Editorial Split Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow">Bespoke Art &amp; Keepsake Studio</span>
+          <h1 class="hero-title">
+            Art That Turns Your Favorite <em>Memories</em> Into Keepsakes.
+          </h1>
+          <p class="hero-desc">
+            From custom-illustrated personalized coloring books and hand-painted canvases to
+            devotional prints and royal e-wedding invitations — every stroke is crafted with emotion,
+            detail, and a personal touch.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#gallery" class="btn btn--primary">Explore Portfolio</a>
+            <a href="#contact" class="btn btn--outline-light">Start a Commission</a>
+          </div>
+
+          <div class="hero-metrics">
+            <div>
+              <div class="metric-value">100% Custom</div>
+              <div class="metric-label">Drawn &amp; painted to your story</div>
+            </div>
+            <div>
+              <div class="metric-value">Print &amp; Digital</div>
+              <div class="metric-label">Framed art, books &amp; e-invites</div>
+            </div>
+            <div>
+              <div class="metric-value">Made with Heart</div>
+              <div class="metric-label">Thoughtful gifts for every milestone</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-frame hero-frame--main">
+            <img src="art1.jpeg" alt="Custom Shiva and Parvati framed devotional illustration by StrokesByHeart" />
+            <div class="frame-caption">
+              <span>Devotional Frame</span>
+              <small>Custom Print</small>
+            </div>
+          </div>
+
+          <div class="hero-frame--stack">
+            <div class="hero-mini-card">
+              <img src="media/coloring-book.jpg" alt="The Palreet Coloring Book personalized birthday gift" />
+              <div class="frame-caption">
+                <span>Coloring Books</span>
+                <small>New</small>
+              </div>
+            </div>
+            <div class="hero-mini-card">
+              <img src="art3.jpg" alt="Custom illustrated wedding wardrobe planner e-invite" />
+              <div class="frame-caption">
+                <span>Wedding Invites</span>
+                <small>Digital</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Studio Craft Strip -->
+    <div class="craft-strip" aria-label="Specialties">
+      <div class="container craft-strip-inner">
+        <span><i class="craft-dot"></i> Personalized Coloring Books</span>
+        <span><i class="craft-dot"></i> Custom Illustrations</span>
+        <span><i class="craft-dot"></i> Hand-Painted Canvases</span>
+        <span><i class="craft-dot"></i> E-Wedding Invites</span>
+        <span><i class="craft-dot"></i> Keepsake Gifting</span>
+      </div>
+    </div>
+
+    <!-- Services Section -->
+    <section id="services" class="section-ivory">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow eyebrow--dark">What We Create</span>
+            <h2 class="section-title section-title--dark">
+              Bespoke Offerings, <em>Tailored to You</em>
+            </h2>
+          </div>
+          <p class="section-lead section-lead--dark">
+            Whether you are celebrating a wedding, surprising your favorite person, or commissioning a centerpiece for your home, every piece begins with your story.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card service-card--featured">
+            <div>
+              <div class="service-top">
+                <div class="service-icon" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
+                    <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+                  </svg>
+                </div>
+                <span class="service-tag">Signature Gift</span>
+              </div>
+              <h3 class="service-title">Personalized Coloring Books</h3>
+              <p class="service-desc">
+                Your favorite photos transformed into custom line-art coloring pages, complete with an illustrated cover, inside jokes, word-search games, and a heartfelt dedication note.
+              </p>
+            </div>
+            <button type="button" class="service-link" data-inquire="Personalized Coloring Book">
+              Inquire for a Coloring Book <span aria-hidden="true">&rarr;</span>
+            </button>
+          </article>
+
+          <article class="service-card">
+            <div>
+              <div class="service-top">
+                <div class="service-icon" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 19l7-7 3 3-7 7-3-3z"/>
+                    <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/>
+                    <path d="M2 2l7.586 7.586"/>
+                  </svg>
+                </div>
+                <span class="service-tag">Digital Art</span>
+              </div>
+              <h3 class="service-title">Custom Illustrations</h3>
+              <p class="service-desc">
+                Expressive digital portraits for couples, best friends, and families — styled with rich color palettes and delivered print-ready or framed.
+              </p>
+            </div>
+            <button type="button" class="service-link" data-inquire="Custom Digital Illustration">
+              Commission an Illustration <span aria-hidden="true">&rarr;</span>
+            </button>
+          </article>
+
+          <article class="service-card">
+            <div>
+              <div class="service-top">
+                <div class="service-icon" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="3" y="3" width="18" height="18" rx="2"/>
+                    <circle cx="8.5" cy="8.5" r="1.5"/>
+                    <path d="M21 15l-5-5L5 21"/>
+                  </svg>
+                </div>
+                <span class="service-tag">Original Paint</span>
+              </div>
+              <h3 class="service-title">Hand-Painted Canvas Art</h3>
+              <p class="service-desc">
+                One-of-a-kind acrylic paintings on textured canvas, painted by hand and signed by the artist to bring warmth to any shelf or wall.
+              </p>
+            </div>
+            <button type="button" class="service-link" data-inquire="Hand-Painted Canvas Art">
+              Order a Canvas Painting <span aria-hidden="true">&rarr;</span>
+            </button>
+          </article>
+
+          <article class="service-card">
+            <div>
+              <div class="service-top">
+                <div class="service-icon" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                    <polyline points="22,6 12,13 2,6"/>
+                  </svg>
+                </div>
+                <span class="service-tag">Weddings</span>
+              </div>
+              <h3 class="service-title">E-Wedding Invites &amp; Planners</h3>
+              <p class="service-desc">
+                Bespoke digital wedding invitations, illustrated couple wardrobe guides, and celebration itineraries tailored to your wedding aesthetic.
+              </p>
+            </div>
+            <button type="button" class="service-link" data-inquire="E-Wedding Invite / Wardrobe Planner">
+              Design Wedding Stationery <span aria-hidden="true">&rarr;</span>
+            </button>
+          </article>
+
+          <article class="service-card">
+            <div>
+              <div class="service-top">
+                <div class="service-icon" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+                  </svg>
+                </div>
+                <span class="service-tag">Statement Prints</span>
+              </div>
+              <h3 class="service-title">Devotional &amp; Cultural Art</h3>
+              <p class="service-desc">
+                Reverent spiritual artwork blending traditional Indian iconography, sacred typography, and contemporary framed aesthetics.
+              </p>
+            </div>
+            <button type="button" class="service-link" data-inquire="Devotional / Cultural Framed Art">
+              Request a Framed Print <span aria-hidden="true">&rarr;</span>
+            </button>
+          </article>
+
+          <article class="service-card">
+            <div>
+              <div class="service-top">
+                <div class="service-icon" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M20 12v10H4V12"/>
+                    <rect x="2" y="7" width="20" height="5"/>
+                    <path d="M12 22V7"/>
+                    <path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z"/>
+                    <path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"/>
+                  </svg>
+                </div>
+                <span class="service-tag">Gifting</span>
+              </div>
+              <h3 class="service-title">Keepsake Mini Prints &amp; Gifts</h3>
+              <p class="service-desc">
+                Pocket-sized illustrated portrait cards, anniversary keepsakes, and personalized add-ons designed to make everyday gifting unforgettable.
+              </p>
+            </div>
+            <button type="button" class="service-link" data-inquire="Keepsake Mini Print / Gift">
+              Create a Keepsake Gift <span aria-hidden="true">&rarr;</span>
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Spotlight: Personalized Coloring Book + Denoised Flip-Through Video -->
+    <section id="coloring-books" class="section-dark">
+      <div class="container spotlight-grid">
+        <div class="spotlight-media">
+          <div class="video-card">
+            <span class="video-badge">Inside Flip-Through</span>
+            <video
+              id="coloringVideo"
+              src="media/coloring-book-flipthrough.mp4"
+              poster="media/coloring-book.jpg"
+              autoplay
+              muted
+              loop
+              playsinline
+              preload="metadata"
+              aria-label="Flip-through video of The Palreet Personalized Coloring Book"
+            ></video>
+            <button type="button" class="video-play-btn" id="videoToggleBtn" aria-label="Pause flip-through video">
+              Pause Reel
+            </button>
+          </div>
+
+          <div
+            class="spotlight-photo"
+            role="button"
+            tabindex="0"
+            data-lightbox-type="image"
+            data-lightbox-src="media/coloring-book.jpg"
+            data-lightbox-category="Personalized Coloring Book"
+            data-lightbox-title="The Palreet Coloring Book"
+            data-lightbox-desc="Custom illustrated cover featuring jersey portrait art, Polaroid memories, hand-lettered stickers, and bespoke interior coloring pages with a personalized word search and birthday letter."
+            aria-label="View full size photo of The Palreet Coloring Book"
+          >
+            <img src="media/coloring-book.jpg" alt="Cover of The Palreet Personalized Coloring Book with custom illustration and Polaroids" />
+          </div>
+        </div>
+
+        <div class="spotlight-copy">
+          <span class="eyebrow">Featured Creation • Best-Selling Gift</span>
+          <h2 class="section-title">
+            Personalized <em>Coloring Books</em> Made From Your Moments
+          </h2>
+          <p class="section-lead">
+            Turn your favorite shared photographs, inside jokes, and milestones into a custom-printed coloring book your favorite person can treasure forever.
+          </p>
+
+          <ul class="feature-list">
+            <li>
+              <div class="feature-check" aria-hidden="true">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              </div>
+              <div>
+                <strong>Custom Cover With Polaroids &amp; Doodles</strong>
+                <span>Tailored titles, illustrated portraits, mini photo cutouts, and custom sticker-style notes.</span>
+              </div>
+            </li>
+            <li>
+              <div class="feature-check" aria-hidden="true">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              </div>
+              <div>
+                <strong>Photo-to-Line-Art Interior Pages</strong>
+                <span>Clean, crisp hand-drawn coloring pages crafted from your real memories plus a custom word-search puzzle.</span>
+              </div>
+            </li>
+            <li>
+              <div class="feature-check" aria-hidden="true">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              </div>
+              <div>
+                <strong>Heartfelt Back-Cover Dedication</strong>
+                <span>Finished with your personal birthday or anniversary letter framed in signature studio doodles.</span>
+              </div>
+            </li>
+          </ul>
+
+          <div class="hero-actions">
+            <button type="button" class="btn btn--primary" data-inquire="Personalized Coloring Book">
+              Order Your Custom Book
+            </button>
+            <button
+              type="button"
+              class="btn btn--outline-light"
+              data-lightbox-type="video"
+              data-lightbox-src="media/coloring-book-flipthrough.mp4"
+              data-lightbox-category="Video Flip-Through"
+              data-lightbox-title="Personalized Coloring Book Walkthrough"
+              data-lightbox-desc="Watch every page turn inside a custom StrokesByHeart coloring book — from the illustrated cover and custom word-search puzzle to detailed photo-to-line-art pages and the heartfelt back-cover note."
+            >
+              Watch Full Reel
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Curated Portfolio Gallery -->
+    <section id="gallery" class="section-ivory">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow eyebrow--dark">Selected Works</span>
+            <h2 class="section-title section-title--dark">
+              Studio <em>Portfolio</em>
+            </h2>
+          </div>
+
+          <div class="filter-bar" role="tablist" aria-label="Filter artwork by category">
+            <button type="button" class="filter-btn is-active" data-filter="all">All Works</button>
+            <button type="button" class="filter-btn" data-filter="coloring">Coloring Books</button>
+            <button type="button" class="filter-btn" data-filter="illustration">Digital Illustrations</button>
+            <button type="button" class="filter-btn" data-filter="canvas">Canvas Art</button>
+            <button type="button" class="filter-btn" data-filter="frames">Frames</button>
+            <button type="button" class="filter-btn" data-filter="wedding">Wedding Invites</button>
+          </div>
+        </div>
+
+        <div class="gallery-grid" id="galleryGrid">
+          <!-- Coloring Book Cover -->
+          <article class="art-card" data-category="coloring">
+            <div
+              class="art-media"
+              role="button"
+              tabindex="0"
+              data-lightbox-type="image"
+              data-lightbox-src="media/coloring-book.jpg"
+              data-lightbox-category="Personalized Coloring Book"
+              data-lightbox-title="The Palreet Coloring Book"
+              data-lightbox-desc="Bespoke birthday coloring book cover featuring illustrated best-friend portraits, Polaroid snapshots, and handwritten notes."
+            >
+              <img src="media/coloring-book.jpg" alt="The Palreet personalized coloring book cover" loading="lazy" />
+              <span class="art-zoom-pill">View Piece</span>
+            </div>
+            <div class="art-body">
+              <span class="art-category">Coloring Book</span>
+              <h3 class="art-title">The Palreet Coloring Book</h3>
+              <p class="art-desc">Custom illustrated cover &amp; personalized birthday keepsake book.</p>
+            </div>
+          </article>
+
+          <!-- Coloring Book Flip-Through Video -->
+          <article class="art-card" data-category="coloring">
+            <div
+              class="art-media"
+              role="button"
+              tabindex="0"
+              data-lightbox-type="video"
+              data-lightbox-src="media/coloring-book-flipthrough.mp4"
+              data-lightbox-category="Coloring Book Reel"
+              data-lightbox-title="Inside Pages Flip-Through"
+              data-lightbox-desc="Full flip-through reel showcasing custom word-search pages, hand-drawn memory coloring sheets, and the dedicated back cover."
+            >
+              <video
+                src="media/coloring-book-flipthrough.mp4"
+                poster="media/coloring-book.jpg"
+                muted
+                loop
+                playsinline
+                autoplay
+                preload="metadata"
+              ></video>
+              <span class="art-zoom-pill">Play Fullscreen</span>
+            </div>
+            <div class="art-body">
+              <span class="art-category">Video Showcase</span>
+              <h3 class="art-title">Coloring Book Flip-Through</h3>
+              <p class="art-desc">Custom word-search puzzle, photo line art &amp; birthday letter.</p>
+            </div>
+          </article>
+
+          <!-- Art 1: Shiva Parvati Devotional Print (Framed) -->
+          <article class="art-card" data-category="illustration frames">
+            <div
+              class="art-media"
+              role="button"
+              tabindex="0"
+              data-lightbox-type="image"
+              data-lightbox-src="art1.jpeg"
+              data-lightbox-category="Frames &amp; Devotional Illustration"
+              data-lightbox-title="Shiv–Parvati Sacred Frame"
+              data-lightbox-desc="Digital devotional illustration of Shiva and Parvati surrounded by concentric Devanagari Om Namah Shivaya typography, presented in a sleek gallery frame."
+            >
+              <img src="art1.jpeg" alt="Framed Shiv Parvati digital illustration with Om Namah Shivaya mantra art" loading="lazy" />
+              <span class="art-zoom-pill">View Piece</span>
+            </div>
+            <div class="art-body">
+              <span class="art-category">Framed Print &bull; Illustration</span>
+              <h3 class="art-title">Shiv–Parvati Sacred Frame</h3>
+              <p class="art-desc">Concentric mantra typography &amp; vibrant devotional framed art.</p>
+            </div>
+          </article>
+
+          <!-- New Digital Illustration: Blush Couple Portrait -->
+          <article class="art-card" data-category="illustration">
+            <div
+              class="art-media"
+              role="button"
+              tabindex="0"
+              data-lightbox-type="image"
+              data-lightbox-src="media/illustration-couple.jpg"
+              data-lightbox-category="Digital Illustration"
+              data-lightbox-title="Blush Couple Digital Portrait"
+              data-lightbox-desc="Custom digital couple illustration set against a soft blush-pink backdrop with crisp line detail and personalized outfit styling."
+            >
+              <img src="media/illustration-couple.jpg" alt="Custom blush couple digital illustration by StrokesByHeart" loading="lazy" />
+              <span class="art-zoom-pill">View Piece</span>
+            </div>
+            <div class="art-body">
+              <span class="art-category">Digital Illustration</span>
+              <h3 class="art-title">Blush Couple Portrait</h3>
+              <p class="art-desc">Custom minimalist digital couple artwork on soft pink.</p>
+            </div>
+          </article>
+
+          <!-- New Framed Art: Custom Framed Portrait -->
+          <article class="art-card" data-category="frames illustration">
+            <div
+              class="art-media"
+              role="button"
+              tabindex="0"
+              data-lightbox-type="image"
+              data-lightbox-src="media/frame-portrait.jpg"
+              data-lightbox-category="Custom Frame &amp; Illustration"
+              data-lightbox-title="Framed Mint Portrait Print"
+              data-lightbox-desc="Custom illustrated portrait printed in rich tones on a mint backdrop and finished inside a sleek matte-black gallery frame."
+            >
+              <img src="media/frame-portrait.jpg" alt="Framed custom digital portrait illustration in black frame" loading="lazy" />
+              <span class="art-zoom-pill">View Piece</span>
+            </div>
+            <div class="art-body">
+              <span class="art-category">Framed Art &bull; Illustration</span>
+              <h3 class="art-title">Framed Mint Portrait</h3>
+              <p class="art-desc">Bespoke digital portrait mounted in a matte-black frame.</p>
+            </div>
+          </article>
+
+          <!-- Art 2: Hand-Painted Canvas -->
+          <article class="art-card" data-category="canvas">
+            <div
+              class="art-media"
+              role="button"
+              tabindex="0"
+              data-lightbox-type="image"
+              data-lightbox-src="art2.jpeg"
+              data-lightbox-category="Hand-Painted Canvas"
+              data-lightbox-title="Hillside Memory on Canvas"
+              data-lightbox-desc="Original hand-painted acrylic canvas portrait capturing a cherished travel photograph, signed in the corner by the artist."
+            >
+              <img src="art2.jpeg" alt="Hand-painted acrylic canvas portrait of two friends on a hillside" loading="lazy" />
+              <span class="art-zoom-pill">View Piece</span>
+            </div>
+            <div class="art-body">
+              <span class="art-category">Canvas Art</span>
+              <h3 class="art-title">Hillside Memory on Canvas</h3>
+              <p class="art-desc">Original textured acrylic portrait painted by hand.</p>
+            </div>
+          </article>
+
+          <!-- New Canvas 1: Mini Easel Told You I'll Be Here -->
+          <article class="art-card" data-category="canvas">
+            <div
+              class="art-media"
+              role="button"
+              tabindex="0"
+              data-lightbox-type="image"
+              data-lightbox-src="media/canvas-easel-infinity.jpg"
+              data-lightbox-category="Hand-Painted Mini Canvas"
+              data-lightbox-title="Told You I'll Be Here &infin;"
+              data-lightbox-desc="Hand-painted comic-panel mini canvas on a wooden tabletop easel celebrating best-friend promises, sunsets, and love."
+            >
+              <img src="media/canvas-easel-infinity.jpg" alt="Hand-painted mini easel canvas reading Told You I'll Be Here" loading="lazy" />
+              <span class="art-zoom-pill">View Piece</span>
+            </div>
+            <div class="art-body">
+              <span class="art-category">Canvas Art</span>
+              <h3 class="art-title">Told You I'll Be Here &infin;</h3>
+              <p class="art-desc">Hand-painted comic-panel mini canvas on wooden easel.</p>
+            </div>
+          </article>
+
+          <!-- New Canvas 2: Mini Easel When The Sun Shine -->
+          <article class="art-card" data-category="canvas">
+            <div
+              class="art-media"
+              role="button"
+              tabindex="0"
+              data-lightbox-type="image"
+              data-lightbox-src="media/canvas-easel-sunshine.jpg"
+              data-lightbox-category="Hand-Painted Mini Canvas"
+              data-lightbox-title="We Shine Together"
+              data-lightbox-desc="Warm acrylic mini canvas on an easel featuring an embracing best-friend portrait and hand-lettered 'When the sun shine we shine together'."
+            >
+              <img src="media/canvas-easel-sunshine.jpg" alt="Hand-painted mini easel canvas reading When The Sun Shine We Shine Together" loading="lazy" />
+              <span class="art-zoom-pill">View Piece</span>
+            </div>
+            <div class="art-body">
+              <span class="art-category">Canvas Art</span>
+              <h3 class="art-title">We Shine Together</h3>
+              <p class="art-desc">Hand-painted textured mini canvas gift on tabletop easel.</p>
+            </div>
+          </article>
+
+          <!-- Art 3: Wedding Wardrobe Planner -->
+          <article class="art-card" data-category="wedding">
+            <div
+              class="art-media"
+              role="button"
+              tabindex="0"
+              data-lightbox-type="image"
+              data-lightbox-src="art3.jpg"
+              data-lightbox-category="E-Wedding Stationery"
+              data-lightbox-title="Royal Wedding Wardrobe Guide"
+              data-lightbox-desc="Custom digital wedding itinerary and wardrobe planner (#kamalkijulie) featuring hand-illustrated couple outfits for Haldi, Sangeet, Wedding, and Pyjama Party."
+            >
+              <img src="art3.jpg" alt="Illustrated Indian wedding wardrobe planner e-invite" loading="lazy" />
+              <span class="art-zoom-pill">View Piece</span>
+            </div>
+            <div class="art-body">
+              <span class="art-category">E-Wedding Invite</span>
+              <h3 class="art-title">Royal Wedding Wardrobe Guide</h3>
+              <p class="art-desc">Custom illustrated celebration dress code &amp; digital invite.</p>
+            </div>
+          </article>
+
+          <!-- Art 4: Keepsake Portrait Card -->
+          <article class="art-card" data-category="illustration">
+            <div
+              class="art-media"
+              role="button"
+              tabindex="0"
+              data-lightbox-type="image"
+              data-lightbox-src="art4.jpg"
+              data-lightbox-category="Custom Keepsake"
+              data-lightbox-title="Couple Portrait Keepsake Card"
+              data-lightbox-desc="Warm digital couple illustration printed on a sleek rounded-corner keepsake card — ideal for wallets, desks, and anniversary gift boxes."
+            >
+              <img src="art4.jpg" alt="Custom couple portrait printed keepsake card on magenta backdrop" loading="lazy" />
+              <span class="art-zoom-pill">View Piece</span>
+            </div>
+            <div class="art-body">
+              <span class="art-category">Keepsake Print</span>
+              <h3 class="art-title">Couple Portrait Keepsake</h3>
+              <p class="art-desc">Pocket-sized illustrated portrait print for effortless gifting.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Studio Process -->
+    <section id="process" class="section-cream">
+      <div class="container">
+        <div class="section-header section-header--center">
+          <span class="eyebrow eyebrow--dark">How Commissions Work</span>
+          <h2 class="section-title section-title--dark">
+            From Your Photos to <em>Finished Art</em>
+          </h2>
+          <p class="section-lead section-lead--dark">
+            A clear, collaborative four-step process so every detail feels right before your keepsake is finalized.
+          </p>
+        </div>
+
+        <div class="process-grid">
+          <div class="process-step">
+            <div class="step-num">01</div>
+            <h3>Share Your Vision</h3>
+            <p>Send your reference photos, occasion details, preferred colors, or wedding theme via WhatsApp or the form below.</p>
+          </div>
+          <div class="process-step">
+            <div class="step-num">02</div>
+            <h3>Concept &amp; Layout</h3>
+            <p>We review timelines, sizing, and creative direction together so your custom piece fits your gifting date.</p>
+          </div>
+          <div class="process-step">
+            <div class="step-num">03</div>
+            <h3>Crafted by Heart</h3>
+            <p>Your artwork is illustrated or painted stroke by stroke, with preview check-ins for digital &amp; coloring book layouts.</p>
+          </div>
+          <div class="process-step">
+            <div class="step-num">04</div>
+            <h3>Deliver &amp; Delight</h3>
+            <p>Receive high-resolution digital files in your inbox or carefully packaged prints, canvases, and books ready to gift.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About the Studio -->
+    <section id="about" class="section-dark">
+      <div class="container about-grid">
+        <div class="studio-emblem-card">
+          <img src="logo.png.jpeg" alt="StrokesByHeart H.ARTISTY circular studio emblem" class="studio-emblem-img" />
+          <p class="studio-quote">&ldquo;Turning fleeting moments into keepsakes — one stroke at a time.&rdquo;</p>
+        </div>
+
+        <div class="about-copy">
+          <span class="eyebrow">Behind the Brush</span>
+          <h2 class="section-title">
+            A Small Dream Built With <em>Big Love</em>
+          </h2>
+          <p>
+            Welcome to <strong>StrokesByHeart (H.ARTISTY)</strong> — an independent creative studio rooted in thoughtful gifting, soft aesthetics, and art that speaks from the heart.
+          </p>
+          <p>
+            From hand-painted canvas portraits and personalized coloring books filled with inside jokes to devotional frames and <em>pyaar</em>-filled wedding invites, every creation starts with real emotion on paper, canvas, or screen.
+          </p>
+          <p>
+            Whether you are surprising a best friend on their birthday, welcoming wedding guests in style, or finding that one frame your room has been missing, we craft art you will hold onto for years.
+          </p>
+
+          <div class="about-pills">
+            <span class="about-pill">Thoughtful Gifting</span>
+            <span class="about-pill">Handcrafted Detail</span>
+            <span class="about-pill">Custom Commissions</span>
+            <span class="about-pill">Made With Emotion</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Commission Inquiry -->
+    <section id="contact" class="section-pookie">
+      <div class="container contact-grid">
+        <div>
+          <span class="eyebrow eyebrow--dark">🎀 Get in Touch</span>
+          <h2 class="section-title section-title--dark">
+            Ready to Create <em>Something Special?</em>
+          </h2>
+          <p class="section-lead section-lead--dark">
+            Reach out directly on WhatsApp, Instagram, or email — or build your custom art brief right here and send it in one click.
+          </p>
+
+          <div class="pookie-badges" aria-label="Studio highlights">
+            <span class="pookie-badge">🎀 Gift-Ready Aesthetics</span>
+            <span class="pookie-badge">💌 Made With Pyaar</span>
+            <span class="pookie-badge">✨ Custom To Your Story</span>
+          </div>
+
+          <div class="contact-cards">
+            <div class="contact-card">
+              <div class="contact-card-left">
+                <div class="contact-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                </div>
+                <div>
+                  <div class="contact-label">Email Studio</div>
+                  <a href="mailto:strokesbyheart@gmail.com" class="contact-value">strokesbyheart@gmail.com</a>
+                </div>
+              </div>
+              <button type="button" class="copy-btn" id="copyEmailBtn">Copy</button>
+            </div>
+
+            <a href="https://instagram.com/strokesbyheart" target="_blank" rel="noopener noreferrer" class="contact-card">
+              <div class="contact-card-left">
+                <div class="contact-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                </div>
+                <div>
+                  <div class="contact-label">Instagram</div>
+                  <div class="contact-value">@strokesbyheart</div>
+                </div>
+              </div>
+              <span class="copy-btn">Visit &rarr;</span>
+            </a>
+
+            <button type="button" class="contact-card" id="directWhatsappBtn">
+              <div class="contact-card-left">
+                <div class="contact-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                </div>
+                <div>
+                  <div class="contact-label">WhatsApp Direct</div>
+                  <div class="contact-value">Message Us on WhatsApp</div>
+                </div>
+              </div>
+              <span class="copy-btn">Chat &rarr;</span>
+            </button>
+          </div>
+        </div>
+
+        <form class="commission-form-card" id="commissionForm">
+          <div class="commission-card-header">
+            <span class="commission-pill">🎀 Custom Order Brief</span>
+            <span class="commission-sparkles" aria-hidden="true">✨ 💌 ✨</span>
+          </div>
+          <h3>Commission Inquiry</h3>
+          <p>Tell us what you are imagining and send your brief straight to WhatsApp or email.</p>
+
+          <div class="form-grid">
+            <div class="form-field">
+              <label for="clientName">Your Name</label>
+              <input id="clientName" name="clientName" type="text" placeholder="e.g., Palak" required />
+            </div>
+
+            <div class="form-field">
+              <label for="artType">Artwork Category</label>
+              <select id="artType" name="artType" required>
+                <option value="Personalized Coloring Book">Personalized Coloring Book</option>
+                <option value="Custom Digital Illustration">Custom Digital Illustration</option>
+                <option value="Hand-Painted Canvas Art">Hand-Painted Canvas Art</option>
+                <option value="E-Wedding Invite / Wardrobe Planner">E-Wedding Invite / Wardrobe Planner</option>
+                <option value="Devotional / Cultural Framed Art">Devotional / Cultural Framed Art</option>
+                <option value="Keepsake Mini Print / Gift">Keepsake Mini Print / Gift</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-field">
+            <label for="occasion">Occasion &amp; Target Date (Optional)</label>
+            <input id="occasion" name="occasion" type="text" placeholder="e.g., Best friend's birthday on 25th" />
+          </div>
+
+          <div class="form-field">
+            <label>Preferred Vibe (Optional)</label>
+            <div class="vibe-chips" id="vibeChips">
+              <button type="button" class="vibe-chip" data-vibe="Soft Pastel Pink">🌸 Soft Pastel Pink</button>
+              <button type="button" class="vibe-chip" data-vibe="Pookie &amp; Cute">🎀 Pookie &amp; Cute</button>
+              <button type="button" class="vibe-chip" data-vibe="Minimal &amp; Warm">🤍 Minimal &amp; Warm</button>
+              <button type="button" class="vibe-chip" data-vibe="Royal &amp; Festive">✨ Royal &amp; Festive</button>
+            </div>
+            <input type="hidden" id="selectedVibe" name="selectedVibe" value="" />
+          </div>
+
+          <div class="form-field">
+            <label for="details">Tell Us Your Idea</label>
+            <textarea id="details" name="details" rows="4" placeholder="Share how many people, preferred theme/colors, or any special notes to include..." required></textarea>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn--pookie">Send via WhatsApp 💌</button>
+            <button type="button" class="btn btn--outline-pink" id="sendEmailBtn">Send via Email ✨</button>
+          </div>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <a href="#top" class="brand">
+          <img src="logo.png.jpeg" alt="StrokesByHeart Logo" class="brand-logo" />
+          <div class="brand-text">
+            <span class="brand-name">StrokesByHeart</span>
+            <span class="brand-sub">Art With a Personal Touch</span>
+          </div>
+        </a>
+
+        <nav class="footer-links" aria-label="Footer">
+          <a href="#services">Services</a>
+          <a href="#coloring-books">Coloring Books</a>
+          <a href="#gallery">Portfolio</a>
+          <a href="#process">Process</a>
+          <a href="#about">Studio</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="yearNow">2026</span> StrokesByHeart &bull; H.ARTISTY. All rights reserved.</p>
+        <p>Handcrafted Custom Illustrations, Coloring Books &amp; Wedding Stationery</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal for Images & Fullscreen Video -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle">
+    <div class="lightbox-dialog">
+      <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close artwork preview">&times;</button>
+      <div class="lightbox-media" id="lightboxMedia"></div>
+      <div class="lightbox-info">
+        <span class="eyebrow" id="lightboxCategory">Portfolio</span>
+        <h3 class="section-title" id="lightboxTitle">Artwork Title</h3>
+        <p class="section-lead" id="lightboxDesc"></p>
+        <div class="hero-actions" style="margin-top: 28px; margin-bottom: 0;">
+          <button type="button" class="btn btn--primary" id="lightboxInquireBtn">Commission Similar Piece</button>
+        </div>
+      </div>
+    </div>
   </div>
-</header>
 
-<section id="hero" class="pink-section">
-  <div class="container hero-content">
-    <h2 class="heading-black">Art with a Personal Touch 🎨</h2>
-    <p>Custom illustrations, canvas frames, and e-wedding invites made with love.</p>
-    <a href="#contact" class="cta-button">Order Now</a>
+  <!-- Floating WhatsApp Studio Concierge -->
+  <button type="button" class="concierge-fab" id="conciergeToggle" aria-expanded="false" aria-controls="conciergePanel">
+    <span class="concierge-bow" aria-hidden="true">🎀</span>
+    Chat With Us
+  </button>
+
+  <div class="concierge-panel" id="conciergePanel" role="dialog" aria-label="WhatsApp Chat With Us">
+    <div class="concierge-head">
+      <div>
+        <h3>🎀 Chat With Us</h3>
+        <p>Message us directly on WhatsApp 💌</p>
+      </div>
+      <button type="button" class="concierge-close" id="conciergeClose" aria-label="Close chat panel">&times;</button>
+    </div>
+    <div class="concierge-body">
+      <p class="concierge-note">Tap a quick idea or write your own message — it opens straight in WhatsApp ✨</p>
+      <div class="quick-prompts">
+        <button type="button" class="quick-prompt" data-prompt="Hi! I'd love pricing and details for a Personalized Coloring Book.">🎀 Coloring Book</button>
+        <button type="button" class="quick-prompt" data-prompt="Hi! I'd like to commission a custom couple/family illustration.">🎨 Illustration</button>
+        <button type="button" class="quick-prompt" data-prompt="Hi! We are looking for custom e-wedding invites & a wardrobe planner.">💌 Wedding Invite</button>
+        <button type="button" class="quick-prompt" data-prompt="Hi! I'd like to order a hand-painted canvas portrait.">🖼️ Canvas Art</button>
+      </div>
+      <textarea id="conciergeMessage" placeholder="Tell us what you loved or want to order..."></textarea>
+      <button type="button" class="btn concierge-send-btn" id="conciergeSendBtn">Send on WhatsApp 💌</button>
+    </div>
   </div>
-</section>
 
-<section id="about">
-  <div class="container">
-    <h2 class="heading-pink">About Us 🌸</h2>
-    <p>Hi! We're Strokes by Heart — a small dream built with big love!
-From hand-painted frames to digital wedding invites, every creation here is a piece of our heart on paper (or canvas, or screen!).
-We believe in thoughtful gifting, soft aesthetics, and art that speaks — whether it’s a custom portrait, a pyaar-filled wedding invite, or that one frame you didn’t know you needed.
-Made with emotion, sealed with creativity, and sprinkled with ✨just the right amount of pookie energy✨.
-
-Let’s turn your moments into keepsakes — one stroke at a time. 💌🖌️</p>
-  </div>
-</section>
-
-<section id="services" class="pink-section">
-  <div class="container">
-    <h2 class="heading-black">Services</h2>
-    <ul class="services-list">
-      <li>🖌️ Custom Illustrations</li>
-      <li>🖼️ Canvas & Framed Art</li>
-      <li>💌 E-Wedding Invites</li>
-      <li>🎁 Personalized Gifts</li>
-    </ul>
-  </div>
-</section>
-
-<section id="gallery">
-  <div class="container">
-    <h2 class="heading-pink">Gallery</h2>
-  <div class="image-row">
-  <img src="art1.jpeg" alt="art 1" />
-  <img src="art2.jpeg" alt="art 2" />
-  <img src="art3.jpg" alt="art 3" />
-  <img src="art4.jpg" alt="art 4" />
-</div>
-  </div>
-</section>
-
-<section id="contact" class="pink-section">
-  <div class="container">
-    <h2 class="heading-black">Contact</h2>
-    <p>📧 Email: <a href="mailto:strokesbyheart@gmail.com">strokesbyheart@gmail.com</a></p>
-    <p>📱 Instagram: <a href="https://instagram.com/strokesbyheart" target="_blank">@strokesbyheart</a></p>
-  </div>
-</section>
-
-<footer>
-  <div class="container">
-    <p>&copy; 2025 StrokesByHeart. All rights reserved.</p>
-  </div>
-</footer>
-
-<!-- Floating Chat Button -->
-<div class="chat-button" onclick="openChat()">
-  🎀 Chat
-</div>
-
-<!-- Chat Modal -->
-<div id="chatModal" class="chat-modal">
-  <div class="chat-box">
-    <span class="close-chat" onclick="closeChat()">&times;</span>
-    <h3>Message Us on WhatsApp 💌</h3>
-    <p>Let us know what you loved or what you want to order 🎨</p>
-    <input id="userMessage" type="text" placeholder="Type your message..." />
-    <button class="send-button" onclick="sendToWhatsApp()">Send</button>
-  </div>
-</div>
-<script>
-  function openChat() {
-    document.getElementById("chatModal").style.display = "block";
-  }
-
-  function closeChat() {
-    document.getElementById("chatModal").style.display = "none";
-  }
-
-  function sendToWhatsApp() {
-    const message = document.getElementById("userMessage").value;
-    const phoneNumber = "919130867880"; // Replace with your WhatsApp number
-    const url = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
-    window.open(url, "_blank");
-    closeChat(); // Optional: close the chat box after sending
-  }
-</script>
-
-
+  <script src="script.js"></script>
 </body>
 </html>
-
-</html>
-
-
